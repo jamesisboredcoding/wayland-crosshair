@@ -1,0 +1,9 @@
+[project]
+name = "wayland-crosshair"
+version = "0.1.0"
+description = "Wayland crosshair overlay (GTK4 + wlr-layer-shell)"
+readme = "README.md"
+requires-python = ">=3.14"
+# GUI runs on the system PyGObject (gi) + GTK4 + gtk4-layer-shell, which are
+# installed as system packages rather than via pip/uv. See README.md.
+dependencies = []
